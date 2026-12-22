@@ -2,6 +2,6 @@
 
 Public page for customers and suppliers: company information, certifications, policies, compliance statements, supplier survey answers, and our corrective action standard.
 
-Live at https://master-electronics-general.github.io/quality-compliance/ once GitHub Pages is turned on (Settings > Pages > Deploy from a branch > main, / (root)).
+Live at https://master-electronics-general.github.io/quality-compliance/
 
 Owner: Master Electronics Quality team
